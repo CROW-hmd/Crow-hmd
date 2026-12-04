@@ -10,5 +10,5 @@
 </p>
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/38bdf8/CROW-hmd" alt="CROW-hmd's Github Chart" width="100%" />
+  <img src="https://raw.githubusercontent.com/CROW-hmd/CROW-hmd/output/github-contribution-grid-snake-dark.svg" alt="Dark Green Contribution Grid" width="100%" />
 </p>
