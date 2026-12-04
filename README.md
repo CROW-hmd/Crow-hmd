@@ -1,4 +1,4 @@
-<h2 align="center">One who lives forever, kills their own legacy</h2>
+<h2 align="center"> Where logic meets art, and code becomes poetry </h2>
 
 <p align="center">
   <!-- بطاقة سلسلة المساهمات (Streak Stats) -->
