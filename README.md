@@ -2,8 +2,7 @@
 
 <p align="center">
   <!-- بطاقة سلسلة المساهمات (Streak Stats) -->
-  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
+<img src="https://streak-stats.demolab.com?user=CROW-hmd&theme=tokyonight&hide_border=true&starting_year=2026" alt="GitHub Streak" /></p>
 
 <p align="center">
   <!-- بطاقة إحصائيات الحساب
